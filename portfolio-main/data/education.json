@@ -1,0 +1,18 @@
+[
+     
+    {
+        "university": "Politeknik Negeri Semarang",
+		"logo": "images/polines-logo.png",
+        "major": "D3 - Electronics Engineering",
+        "year": "2023 - 2026",
+        "description": "Polytechnic studies focus on advanced industrial systems, covering microcontrollers, PLC automation, robotics, control systems, and PCB manufacturing."
+    },
+    {
+        "university": "SMA Negeri 2 Semarang",
+		"logo": "images/smandam.jpg",
+        "major": "Science",
+        "year": "2020 - 2023",
+        "description": "Secondary school offering a broad range of subjects and general education."
+    }
+
+]

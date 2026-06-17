@@ -1,0 +1,33 @@
+{
+    "name": "Muhammad Salman Alfarisi - Electronic Engineering",
+    "description": "Dedicated and dynamic Computer Engineer with a passion for teaching and sharing knowledge. Possessing extensive experience in both industry and academia, with a solid foundation in computer engineering principles and technologies. Proven track record of delivering engaging lectures and fostering an interactive learning environment conducive to student success. Adept at integrating real-world examples and practical applications into curriculum to enhance student understanding. Committed to staying abreast of emerging trends in computer engineering and incorporating them into instructional materials. Seeking to leverage expertise in computer engineering and passion for education to inspire and empower the next generation of engineers.",
+    "profileImage": "images/Fris.jpeg",
+    "email": "frissalman23@gmail.com",
+    "phone": "+6281937349957",
+    "socialMedia": [
+        {
+            "platform": "Instagram",
+            "url": "https://instagram.com//frisslmn"
+        },
+        {
+            "platform": "GitHub",
+            "url": "https://github.com/frissalman"
+        },
+        {
+            "platform": "Twitter",
+            "url": "https://twitter.com/FrisSalman81954"
+        }
+    ],
+    "cv": {
+			"text": "Download CV",
+			"file": "docs/NCV.pdf",
+			"icon": "fas fa-file-pdf"
+	},
+    "skills": [
+    {"name": "PCB Design", "icon": "fas fa-heart-PCB", "level": 75}, {"name": "soldering and desoldering", "icon": "fab fa-Solder", "level": 85},
+    {"name": "hardware assembly", "icon": "fas fa-Tools", "level": 80}, {"name": "Project Management", "icon": "fas fa-list-check", "level": 85},
+    {"name": "Internet of Things", "icon": "fas fa-wifi", "level": 65}, {"name": "Foreign Languages", "icon": "fas fa-language", "level": 85},
+    {"name": "Electronics Measuring Tools", "icon": "fas fa-Multi", "level": 90}, {"name": "Teamwork", "icon": "fas fa-pen", "level": 90},
+	{"name": "Hardware Programming", "icon": "fas fa-c", "level": 60}
+    ]
+}

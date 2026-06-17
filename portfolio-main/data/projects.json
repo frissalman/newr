@@ -1,0 +1,38 @@
+[
+    {
+        "title": "Arduino-Based Egg Incubator With Automatic Temperature Control",
+        "year": "2025",
+        "fund": "Academic Project",
+        "partner": "Politeknik Negeri Semarang",
+        "role": "Project Team Member",
+        "description": "Developed a portable, solar-powered water purification system for rural communities. Achieved 99.9% purification efficiency.",
+        "image": "images/telur.jpeg"
+    },
+    {
+        "title": "Temperature control for a fruit dryer using an Arduino Uno microcontroller",
+        "year": "2025",
+        "partner": "Politeknik Negeri Semarang",
+        "role": "Project Team Member",
+        "description": "Implemented robotic automation in assembly line, increasing production efficiency by 30% while reducing defects by 25%.",
+        "image": "images/project2.png",
+        "link": "https://example.com/assembly-optimization"
+    },
+	{
+        "title": "Simulation System Circuit for Pizza Oven Temperature Control",
+        "year": "2025",
+        "partner": "Politeknik Negeri Semarang",
+        "role": "Project Team Member",
+        "description": "Implemented robotic automation in assembly line, increasing production efficiency by 30% while reducing defects by 25%.",
+        "image": "images/pizza.jpeg"
+    },
+    {
+        "title": "Aquarium temperature control using an IoT-based ESP8266",
+        "year": "2025",
+        "partner": "Politeknik Negeri Semarang",
+        "role": "Project Team Member",
+        "description": "Implemented robotic automation in assembly line, increasing production efficiency by 30% while reducing defects by 25%.",
+        "image": "images/project2.png",
+        "link": "https://example.com/assembly-optimization"
+    }
+
+]
